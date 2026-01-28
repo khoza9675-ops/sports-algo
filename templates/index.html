@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Betting Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Soccer Betting Dashboard</h1>
+    </header>
+
+    <main>
+        <!-- Match Analysis Form -->
+        <section id="match-form">
+            <h2>Analyze Match</h2>
+            <form id="analyzeForm">
+                <label for="home">Home Team:</label>
+                <input type="text" id="home" name="home" required>
+
+                <label for="away">Away Team:</label>
+                <input type="text" id="away" name="away" required>
+
+                <label for="odds_h">Home Odds:</label>
+                <input type="number" step="0.01" id="odds_h" name="odds_h" required>
+
+                <label for="odds_d">Draw Odds:</label>
+                <input type="number" step="0.01" id="odds_d" name="odds_d" required>
+
+                <label for="odds_a">Away Odds:</label>
+                <input type="number" step="0.01" id="odds_a" name="odds_a" required>
+
+                <button type="submit">Analyze</button>
+            </form>
+        </section>
+
+        <!-- Results Table -->
+        <section id="results">
+            <h2>Analysis Results</h2>
+            <table id="resultsTable">
+                <thead>
+                    <tr>
+                        <th>Market</th>
+                        <th>Probability</th>
+                        <th>EV</th>
+                        <th>Kelly</th>
+                        <th>Recommendation</th>
+                        <th>ML Enhancement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Rows dynamically inserted by JS -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SoccerAlgo</p>
+    </footer>
+</body>
+</html>
+
